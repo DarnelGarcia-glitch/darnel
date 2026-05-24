@@ -4,16 +4,15 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class studentmngt extends Model
+class Student extends Model
 {
-    use HasFactory;
-    protected $table = '3a_tbl';
-    protected $primarykey = 'id';
+    protected $table = 'students';
+    protected $primaryKey = 'id';
     protected $fillable = [
         'fname',
         'lname',
         'mname',
-        'add',
+        'address',
         'dobirth',
-    ]
+    ];
 }

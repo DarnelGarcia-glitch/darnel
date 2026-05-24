@@ -11,12 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('3a_tbl', function (Blueprint $table) {
-            $table->string('id')->primary();
+        Schema::create('students', function (Blueprint $table) {
+            $table->id();
             $table->string('fname');
             $table->string('lname');
-            $table->string('mname');
-            $table->string('add');
+            $table->string('mname')->nullable();
+            $table->string('address');
             $table->date('dobirth');
             $table->timestamps();
         });
@@ -27,6 +27,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        //
+        schema::dropIfExists('students');
     }
 };
